@@ -34,3 +34,10 @@ pub fn launch_version(version: &str) {
 	)
 	.unwrap()
 }
+
+pub fn install_fabric(version: &str, loader: &str) {
+	let base_path = PathBuf::from(std::env::home_dir().unwrap()).join(".saturn-launcher");
+	let instances_path = base_path.join("instances");
+	let instance = instances_path.join(version);
+	fabric::install_fabric(&instance, version, loader).unwrap()
+}

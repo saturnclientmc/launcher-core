@@ -1,12 +1,12 @@
 [package]
-name = "smallauncher_lib"
-version = "0.1.1"
-description = "smallauncher core library"
+name = "saturn-launcher"
+version = "0.0.7"
+description = "Saturn Client launcher core library"
 edition = "2021"
-authors = ["Heráclito de Quadros Saldanha <heraclitoqsaldanha@gmail.com>"]
-license = "MIT OR Unlicense"
-keywords = ["smallauncher", "minecraft", "launcher"]
-homepage = "https://smallauncher.com/"
+authors = ["Heráclito de Quadros Saldanha <heraclitoqsaldanha@gmail.com>", "Kleo-dev", "Saturn Client MC"]
+license = "Apache-2.0"
+keywords = ["saturn", "client", "minecraft", "launcher"]
+homepage = "https://saturnclientmc.netlify.app/"
 
 [dependencies]
 serde = { version = "1.0.197", features = ["derive"] }
